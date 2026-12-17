@@ -1,5 +1,3 @@
-# CSV File Analysis
-
 ## Introduction
 
 This page describes the data used by Capitale SmartStay. All files come from [Inside Airbnb](https://insideairbnb.com/it/get-the-data/), Rome snapshot of **17 September 2026**.
